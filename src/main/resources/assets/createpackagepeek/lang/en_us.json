@@ -1,0 +1,13 @@
+{
+  "itemGroup.createpackagepeek": "Example Mod Tab",
+  "block.createpackagepeek.example_block": "Example Block",
+  "item.createpackagepeek.example_item": "Example Item",
+
+  "createpackagepeek.configuration.title": "Create Package Peek Configs",
+  "createpackagepeek.configuration.section.createpackagepeek.common.toml": "Create Package Peek Configs",
+  "createpackagepeek.configuration.section.createpackagepeek.common.toml.title": "Create Package Peek Configs",
+  "createpackagepeek.configuration.items": "Item List",
+  "createpackagepeek.configuration.logDirtBlock": "Log Dirt Block",
+  "createpackagepeek.configuration.magicNumberIntroduction": "Magic Number Text",
+  "createpackagepeek.configuration.magicNumber": "Magic Number"
+}
